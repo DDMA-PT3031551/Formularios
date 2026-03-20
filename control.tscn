@@ -1,0 +1,44 @@
+[gd_scene format=3 uid="uid://8yblh68mncs7"]
+
+[ext_resource type="Script" uid="uid://bq23p33k5jddf" path="res://control.gd" id="1_0fbet"]
+
+[node name="Control" type="Control" unique_id=399698927]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_0fbet")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=1810877340]
+layout_mode = 0
+offset_left = 33.0
+offset_top = 22.0
+offset_right = 471.0
+offset_bottom = 593.0
+
+[node name="InputNome" type="LineEdit" parent="VBoxContainer" unique_id=792259359]
+layout_mode = 2
+placeholder_text = "Username"
+
+[node name="InputEmail" type="LineEdit" parent="VBoxContainer" unique_id=1008390347]
+layout_mode = 2
+placeholder_text = "Email"
+
+[node name="InputSenha" type="LineEdit" parent="VBoxContainer" unique_id=1615787499]
+layout_mode = 2
+placeholder_text = "Senha"
+secret = true
+
+[node name="InputConfirmarSenha" type="LineEdit" parent="VBoxContainer" unique_id=1431914212]
+layout_mode = 2
+placeholder_text = "Confirmar senha"
+secret = true
+
+[node name="BotaoCadastrar" type="Button" parent="VBoxContainer" unique_id=1424012777]
+layout_mode = 2
+text = "Cadastrar"
+
+[node name="LabelMensagem" type="Label" parent="VBoxContainer" unique_id=1609471656]
+layout_mode = 2
